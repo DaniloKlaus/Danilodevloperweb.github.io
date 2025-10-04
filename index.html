@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coração para Maria Clara</title>
+    <style>
+        body {
+            display: flex;
+            flex-direction: column; 
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            background-color: #1a0a1a;
+            perspective: 800px; 
+            font-family: 'Arial', sans-serif; 
+            color: #fff; 
+        }
+
+        .heart-and-text-container {
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            width: 300px;
+            height: auto;
+            animation: rotate-scene 10s infinite linear;
+            transform-style: preserve-3d;
+        }
+
+        .heart-svg {
+            width: 200px;
+            height: auto;
+            fill: #ff4d4d;
+            filter: drop-shadow(0 0 15px #ff4d4d) drop-shadow(0 0 40px #ff2b2b);
+            margin-bottom: 20px;
+            animation: pulse 1.2s infinite cubic-bezier(0.215, 0.610, 0.355, 1);
+        }
+
+        .name-text {
+            font-size: 3em;
+            font-weight: bold;
+            color: #ff4d4d;
+            text-shadow: 0 0 10px #ff4d4d, 0 0 20px #ff2b2b;
+            animation: pulse 1.2s infinite cubic-bezier(0.215, 0.610, 0.355, 1);
+            transform-origin: center center;
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.1); }
+            100% { transform: scale(1); }
+        }
+
+        @keyframes rotate-scene {
+            0% { transform: rotateY(0deg); }
+            100% { transform: rotateY(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="heart-and-text-container">
+        <svg class="heart-svg" viewBox="0 0 24 24">
+            <path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/>
+        </svg>
+        <div class="name-text">com carinho DK...</div>
+    </div>
+</body>
+</html>
